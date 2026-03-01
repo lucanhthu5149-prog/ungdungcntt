@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dịch vụ CNTT | 12A2</title>
+    <style>
+        :root {
+            --primary: #ff0055; /* Neon Crimson */
+            --secondary: #10b981; /* Safety Green */
+            --bg: #05070a;
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --text: #f1f5f9;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Inter', system-ui, -apple-system, sans-serif; 
+            background: white; 
+            color: var(--text); 
+            line-height: 1.6;
+        }
+
+        /* Thanh tiến trình Led Green - 84% */
+        .progress-container { 
+            width: 100%; height: 4px; background: rgba(255,255,255,0.05); 
+            position: fixed; top: 0; z-index: 9999; 
+        }
+        .progress-bar { 
+            width: 84%; 
+            height: 100%; 
+            background: linear-gradient(to right, var(--secondary), #34d399);
+            box-shadow: 0 0 15px var(--secondary);
+        }
+
+        header { 
+            padding: 60px 20px; 
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(16, 185, 129, 0.05), transparent);
+        }
+        header h1 { 
+            font-size: 2.2rem; 
+            background: linear-gradient(to right, var(--secondary), #34d399);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+        }
+
+        /* Navigation Glassmorphism */
+        nav { 
+            background: lightblue;
+            backdrop-filter: blur(15px);
+            position: sticky; top: 4px; z-index: 1000;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        nav ul { max-width: 1200px; margin: 0 auto; list-style: none; display: flex; justify-content: center; flex-wrap: wrap; }
+        nav a { display: block; padding: 18px 20px; text-decoration: none; color: #64748b; font-weight: 700; font-size: 1.0rem; text-transform: uppercase; }
+        .active { color: var(--secondary) !important; border-bottom: 2px solid var(--secondary); }
+
+        main { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+        
+        /* Service Cards */
+        .service-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: 0.5s;
+        }
+        .service-card:hover { 
+            border-color: var(--secondary);
+            background: rgba(16, 185, 129, 0.02);
+            transform: translateY(-10px);
+            box-shadow: 0 0 30px rgba(16, 185, 129, 0.1);
+        }
+        
+        .img-wrap { width: 100%; height: 250px; overflow: hidden; }
+        .img-wrap img { width: 100%; height: 100%; object-fit: cover; opacity: 0.8; }
+        
+        .content-wrap { padding: 40px; }
+        .content-wrap h2 { color: var(--secondary); margin-bottom: 20px; font-size: 1.6rem; border-left: 4px solid var(--secondary); padding-left: 15px; }
+        .content-wrap p { color: #000000; font-size: 1.05rem; }
+
+        .diagram-nexus {
+            margin-top: 30px;
+            padding: 20px;
+            background: rgba(0,0,0,0.3);
+            border: 1px dashed rgba(16, 185, 129, 0.3);
+            border-radius: 12px;
+            font-size: 0.9rem;
+            color: #000000;
+            text-align: center;
+        }
+
+        footer { padding: 60px; text-align: center; color: #000000; border-top: 1px solid rgba(255,255,255,0.05); }
+        l{color: black; font-size: 1.2rem}
+    </style>
+</head>
+<body>
+
+<div class="progress-container"><div class="progress-bar"></div></div>
+
+<header>
+    <h1>DỊCH VỤ CÔNG NGHỆ THÔNG TIN</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="web.html">TRANG CHỦ</a></li>
+        <li><a href="phan1.html">DỊCH VỤ</a></li>
+        <li><a href="phan2.html">QUẢN TRỊ</a></li>
+        <li><a href="phan3.html">PHẦN MỀM</a></li>
+        <li><a href="phan4.html">CHUYỂN ĐỔI SỐ</a></li>
+        <li><a href="phan5.html" class="active">ỨNG DỤNG CNTT</a></li>
+        <li><a href="phan6.html">LIÊN HỆ</a></li>
+    </ul>
+</nav>
+
+<main>
+    <div class="service-container">
+        <div class="service-card">
+            <div class="img-wrap">
+                <video src="C:\Users\ANH THU\Downloads\Ngành Truyền Thông Đa Phương Tiện - 2D Video Animation  ANIMATION - Hallo Foxx (360p, h264).mp4" width="520" height="400" controls></video>
+            </div>
+            <div class="content-wrap">
+                <h2>Truyền thông đa phương tiện</h2>
+               <l><p><strong>Chuyên viên thiết kế đồ họa:</strong> Sử dụng Photoshop, Illustrator để tạo ấn phẩm thẩm mỹ.</p></l>
+                
+                <l><p><strong>Thiết kế truyền thông đa phương tiện:</strong> Xử lý âm thanh, hình ảnh cho sản phẩm số.</p></l>
+                
+                <l><p><strong>Nhà phát triển trang web:</strong> Thiết kế giao diện, menu điều hướng và lập trình.</p></l>
+                
+                <l><p><strong>Chuyên viên kỹ xảo điện ảnh:</strong> Làm hậu kỳ, tạo hiệu ứng cho phim, trò chơi.</p></l>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <div class="img-wrap">"
+                            <img src="https://ebh.vn/Content/Clients/cong-nghe-thong-tin.jpg" width="520" height="400" alt="Cyber Security">
+            </div>
+            <div class="content-wrap">
+                <h2>Các ngành khác</h2>
+              <p><strong>Nhà phân tích/Khoa học dữ liệu:</strong> Phân tích dữ liệu để phát hiện xu hướng, tri thức tiềm ẩn bằng học máy và AI.</p>
+                
+                <p><strong>Kỹ sư GIS:</strong> Sử dụng hệ thống thông tin địa lý để tạo và quản lý bản đồ số cho quy hoạch đô thị, quốc phòng.</p>
+                
+                <p><strong>Công nghệ tài chính (Fintech):</strong> Ứng dụng AI, điện toán đám mây và khai phá dữ liệu trong dịch vụ ngân hàng, đầu tư.</p>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    DỰ ÁN ĐỊNH HƯỚNG NGHỀ NGHIỆP | LỚP 12A2 - THPT BÌNH PHÚ
+    <br>Người thiết kế hệ thống: Lục Anh Thư
+</footer>
+
+</body>
+</html>
